@@ -678,6 +678,9 @@ ca:
         new_tos_fields:
           sign_up: Crear un compte
           sign_up_title: Acabar de crear el teu compte
+      passkey_sessions:
+        create:
+          invalid: No s’ha pogut iniciar la sessió amb la clau d’accés. Torna-ho a provar o inicia la sessió amb el correu electrònic i la contrasenya.
       registrations:
         create:
           error: S'ha produït un error en crear el teu compte.
@@ -722,6 +725,11 @@ ca:
           show_password: Mostrar contrasenya
           shown_password: La contrasenya és visible
         placeholder_email: hi@example.org
+      two_factor_challenges:
+        show:
+          back_to_login: Torna a l’inici de sessió
+          expired: La sol·licitud del codi ha caducat. Torna a iniciar la sessió.
+          title: Introdueix el codi
     documents:
       one: "%{count} document"
       other: "%{count} documents"
@@ -1754,6 +1762,159 @@ ca:
       help_text: "<strong>Advertència:</strong> Pot ser que el contingut sigui traduït automàticament i no sigui 100% acurat."
       show_original: Mostra el text original
       show_translated: Mostra el text de la traducció automàtica
+    two_factor:
+      authenticators:
+        destroy:
+          error: No s’ha pogut eliminar el segon factor.
+          success: S’ha eliminat el segon factor del teu compte.
+        recovery_codes:
+          copied: Copiats!
+          copied_message: S’han copiat els codis de recuperació al porta-retalls.
+          copy: Copia els codis
+          download: Descarrega el fitxer .txt
+          explanation: Cada codi es pot fer servir una sola vegada. Si perds l’accés a l’aplicació d’autenticació, pots iniciar la sessió amb un codi de recuperació.
+          saved: He desat els codis
+          store_them: Desa aquests codis com desaries una contrasenya.
+          title: Codis de recuperació
+      challenge:
+        code_sent: T’hem enviat un codi nou per correu electrònic.
+        code_throttled: T’acabem d’enviar un codi. Espera un minut abans de sol·licitar-ne un altre.
+        confirm: Confirma
+        email:
+          alternative: Envia’m un codi per correu electrònic
+          code_label: Introdueix el codi del correu electrònic
+          intro: Hem enviat un codi d’un sol ús a %{email}.
+          resend: Envia un codi nou
+          wrong: El codi no és correcte. Torna-ho a provar.
+        passkey:
+          alternative: Fes servir una clau d’accés
+          button: Fes servir la clau d’accés
+          failed: No s’ha pogut fer servir la clau d’accés. Torna-ho a provar. Si la clau d’accés és en un altre dispositiu, inicia la sessió amb un codi de recuperació o un altre mètode i afegeix una clau d’accés en aquest dispositiu.
+          intro: Confirma amb una clau d’accés desada en aquest dispositiu.
+          unsupported: Aquest navegador no és compatible amb les claus d’accés.
+          wrong: No s’ha pogut verificar la clau d’accés. Torna-ho a provar.
+        recovery:
+          alternative: Fes servir un codi de recuperació
+          code_label: Introdueix un dels teus codis de recuperació
+          intro: Cada codi de recuperació es pot fer servir una sola vegada. Els vas rebre quan vas configurar el segon factor.
+          wrong: El codi no és correcte. Torna-ho a provar.
+        totp:
+          alternative: Fes servir l’aplicació d’autenticació
+          code_label: Introdueix el codi de 6 dígits que mostra l’aplicació
+          intro: Obre l’aplicació d’autenticació al telèfon i introdueix el codi que hi apareix.
+          wrong: El codi no és correcte. Torna-ho a provar.
+      email_authenticators:
+        create:
+          error: No s’ha pogut activar el codi per correu electrònic.
+          success: S’ha activat el codi per correu electrònic per al teu compte.
+      passkey_authenticators:
+        create:
+          error: No s’ha pogut afegir la clau d’accés. Torna-ho a provar.
+          success: S’ha afegit la clau d’accés al teu compte.
+        new:
+          cancel: Cancel·la
+          create: Crea una clau d’accés
+          duplicate: Aquest dispositiu ja té una clau d’accés per a aquest compte.
+          failed: No s’ha pogut crear la clau d’accés. Torna-ho a provar.
+          intro: El dispositiu et demanarà l’empremta dactilar, el reconeixement facial o una clau de seguretat. Afegeix una clau d’accés a cada dispositiu des del qual iniciïs la sessió.
+          name_label: Nom de la clau d’accés
+          name_placeholder: El meu portàtil
+          title: Afegeix una clau d’accés
+          unsupported: Aquest navegador no és compatible amb les claus d’accés.
+      recovery_codes:
+        create:
+          success: S’han regenerat els codis de recuperació.
+      setup:
+        added_on: 'Data d’alta: %{date}'
+        email:
+          codes_sent_to: Els codis s’envien a %{email}
+          disable_confirm: Vols desactivar el codi per correu electrònic?
+          title: Codi per correu electrònic
+        last_used_on: 'Darrer ús: %{date}'
+        passkey:
+          empty_text: Inicia la sessió amb l’empremta dactilar, el reconeixement facial o el bloqueig de pantalla, sense escriure la contrasenya. La clau d’accés es desa al dispositiu i també serveix com a segon factor.
+          empty_title: Amb les claus d’accés no cal recordar contrasenyes complexes.
+          remove_confirm: Vols eliminar aquesta clau d’accés?
+          title: Clau d’accés
+        remove: Elimina
+        totp:
+          remove_confirm: Vols eliminar l’aplicació d’autenticació?
+          title: Aplicació d’autenticació
+        turn_off: Desactiva
+      totp_authenticators:
+        create:
+          error: El codi no és correcte. Comprova el codi a l’aplicació i torna-ho a provar.
+          success: S’ha afegit l’aplicació d’autenticació al teu compte.
+        new:
+          cancel: Cancel·la
+          code_step: Introdueix el codi de 6 dígits que mostra l’aplicació
+          confirm: Confirma
+          error: L’aplicació d’autenticació ja està configurada.
+          manual_key: 'No pots escanejar el codi QR? Introdueix la clau manualment:'
+          qr_code_alt: Codi QR per afegir aquest compte a una aplicació d’autenticació
+          scan_step: Escaneja aquest codi QR amb l’aplicació
+          title: Afegeix una aplicació d’autenticació
+          works_with: Compatible amb Google Authenticator, Microsoft Authenticator, FreeOTP i aplicacions similars.
+    two_factor_authentications:
+      setup_required:
+        alert: Has de configurar l’autenticació de dos factors per continuar.
+      show:
+        add: Afegeix un mètode
+        add_another: Afegeix un altre mètode
+        methods: Els teus mètodes d’inici de sessió
+        regenerate: Regenera
+        regenerate_confirm: Vols continuar? Els codis actuals deixaran de funcionar.
+        required_by: La teva organització exigeix l’autenticació de dos factors per al teu compte. Pots ajornar-ne la configuració fins al %{date}.
+        required_now: La teva organització exigeix l’autenticació de dos factors per al teu compte. Configura-la per continuar.
+        unused_codes:
+          one: "%{count} codi sense fer servir"
+          other: "%{count} codis sense fer servir"
+    two_factor_confirmations:
+      show:
+        actions:
+          authenticators:
+            destroy: Confirma que vols eliminar un mètode de segon factor
+          email_authenticators:
+            create: Confirma que vols activar el codi per correu electrònic
+          passkey_authenticators:
+            create: Confirma que vols afegir una clau d’accés
+            new: Confirma que vols afegir una clau d’accés
+          recovery_codes:
+            create: Confirma que vols regenerar els codis de recuperació
+          totp_authenticators:
+            create: Confirma que vols afegir una aplicació d’autenticació
+            new: Confirma que vols afegir una aplicació d’autenticació
+        back: Torna a l’autenticació de dos factors
+        confirmed: S’ha confirmat l’accés. Ja pots canviar la configuració de l’autenticació de dos factors.
+        exhausted: Has introduït massa codis incorrectes. Torna-ho a provar.
+        expired: La sol·licitud del codi ha caducat. Torna-ho a provar.
+        intro: Per canviar la configuració de l’autenticació de dos factors, primer confirma l’accés al teu compte.
+        or_use_code: O fes servir un codi
+        password_button: Confirma amb la contrasenya
+        title: Confirma l’accés
+        wrong_password: La contrasenya no és correcta. Torna-ho a provar.
+    two_factor_mailer:
+      attempts_exhausted:
+        action: Canvia la contrasenya
+        advice: S’ha introduït la contrasenya correcta, de manera que és possible que algú la conegui. Et recomanem que la canviïs.
+        instruction: Algú ha introduït massa codis de verificació incorrectes en intentar iniciar la sessió al teu compte. Hem blocat l’intent.
+        subject: S’ha blocat un intent d’inici de sessió al teu compte
+      challenge_code:
+        expiry:
+          one: El codi caduca d’aquí a %{count} minut.
+          other: El codi caduca d’aquí a %{count} minuts.
+        ignore: Si no has sol·licitat aquest codi, és possible que algú conegui la teva contrasenya. Et recomanem que la canviïs.
+        instruction: 'Fes servir aquest codi per confirmar la teva identitat:'
+        subject: El teu codi de verificació
+      factors_reset:
+        action: Configura un segon factor nou
+        advice: Si no has sol·licitat aquest canvi, posa’t en contacte immediatament amb l’equip d’administració de la plataforma i canvia la contrasenya.
+        instruction: L’equip d’administració ha eliminat tots els segons factors i els codis de recuperació del teu compte. Ara pots iniciar la sessió només amb la contrasenya.
+        subject: S’ha restablert l’autenticació de dos factors del teu compte
+      greeting: Hola, %{name}!
+    two_factor_setup_message:
+      cta_html: La teva organització exigeix l’autenticació de dos factors. <a href="%{path}">Configura-la</a> abans de la data límit (%{deadline}).
+      dismiss: Recorda-m’ho més endavant
     user_activity:
       index:
         no_activities_warning: Aquesta participant encara no ha tingut cap activitat.
@@ -1848,6 +2009,7 @@ ca:
       locked: El teu compte està bloquejat.
       not_found_in_database: El %{authentication_keys} o la contrasenya no són vàlids.
       timeout: La teva sessió ha expirat. Si us plau, torna a iniciar-la per continuar.
+      two_factor_exhausted: Has introduït massa codis incorrectes. Espera uns minuts i torna a iniciar la sessió.
       unauthenticated: Cal iniciar sessió o crear un compte abans de continuar.
     invitations:
       edit:
@@ -2204,6 +2366,7 @@ ca:
         profile: El meu compte
         public_profile: El meu perfil públic
         title: Enllaços del perfil
+        two_factor_authentication: Inici de sessió i seguretat
         unread_conversations: Tens converses sense llegir
         unread_notifications: Tens notificacions sense llegir
       user_profile:
@@ -2214,6 +2377,7 @@ ca:
         notifications_settings: Configuració de les notificacions
         profile: Perfil
         title: Configuració de la participant
+        two_factor_authentication: Inici de sessió i seguretat
   locale:
     name: Català
     name_with_error: Català (error!)

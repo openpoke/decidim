@@ -678,6 +678,9 @@ es:
         new_tos_fields:
           sign_up: Crear una cuenta
           sign_up_title: Terminar de crear tu cuenta
+      passkey_sessions:
+        create:
+          invalid: No se ha podido iniciar sesión con la llave de acceso. Inténtalo de nuevo o inicia sesión con tu correo electrónico y contraseña.
       registrations:
         create:
           error: Se ha producido un error al crear tu cuenta.
@@ -722,6 +725,11 @@ es:
           show_password: Mostrar contraseña
           shown_password: La contraseña es visible
         placeholder_email: hi@example.org
+      two_factor_challenges:
+        show:
+          back_to_login: Volver al inicio de sesión
+          expired: La solicitud del código ha caducado. Vuelve a iniciar sesión.
+          title: Introduce el código
     documents:
       one: "%{count} documento"
       other: "%{count} documentos"
@@ -1754,6 +1762,159 @@ es:
       help_text: "<strong>Advertencia:</strong> El contenido puede ser traducido automáticamente y no ser 100% preciso."
       show_original: Mostrar el texto original
       show_translated: Mostrar el texto traducido automáticamente
+    two_factor:
+      authenticators:
+        destroy:
+          error: No se ha podido eliminar el segundo factor.
+          success: Se ha eliminado el segundo factor de tu cuenta.
+        recovery_codes:
+          copied: ¡Copiados!
+          copied_message: Se han copiado los códigos de recuperación al portapapeles.
+          copy: Copiar los códigos
+          download: Descargar archivo .txt
+          explanation: Cada código se puede usar una sola vez. Si pierdes el acceso a la aplicación de autenticación, puedes iniciar sesión con un código de recuperación.
+          saved: He guardado los códigos
+          store_them: Guarda estos códigos como guardarías una contraseña.
+          title: Códigos de recuperación
+      challenge:
+        code_sent: Te hemos enviado un nuevo código por correo electrónico.
+        code_throttled: Acabamos de enviarte un código. Espera un minuto antes de solicitar otro.
+        confirm: Confirmar
+        email:
+          alternative: Enviarme un código por correo electrónico
+          code_label: Introduce el código del correo electrónico
+          intro: Hemos enviado un código de un solo uso a %{email}.
+          resend: Enviar un nuevo código
+          wrong: El código no es correcto. Inténtalo de nuevo.
+        passkey:
+          alternative: Usar una llave de acceso
+          button: Usar la llave de acceso
+          failed: No se ha podido usar la llave de acceso. Inténtalo de nuevo. Si la llave de acceso está en otro dispositivo, inicia sesión con un código de recuperación u otro método y añade una llave de acceso en este dispositivo.
+          intro: Confirma con una llave de acceso guardada en este dispositivo.
+          unsupported: Este navegador no es compatible con las llaves de acceso.
+          wrong: No se ha podido verificar la llave de acceso. Inténtalo de nuevo.
+        recovery:
+          alternative: Usar un código de recuperación
+          code_label: Introduce uno de tus códigos de recuperación
+          intro: Cada código de recuperación se puede usar una sola vez. Recibiste estos códigos al configurar el segundo factor.
+          wrong: El código no es correcto. Inténtalo de nuevo.
+        totp:
+          alternative: Usar la aplicación de autenticación
+          code_label: Introduce el código de 6 dígitos que muestra la aplicación
+          intro: Abre la aplicación de autenticación en tu teléfono e introduce el código que aparece.
+          wrong: El código no es correcto. Inténtalo de nuevo.
+      email_authenticators:
+        create:
+          error: No se ha podido activar el código por correo electrónico.
+          success: Se ha activado el código por correo electrónico para tu cuenta.
+      passkey_authenticators:
+        create:
+          error: No se ha podido añadir la llave de acceso. Inténtalo de nuevo.
+          success: Se ha añadido la llave de acceso a tu cuenta.
+        new:
+          cancel: Cancelar
+          create: Crear una llave de acceso
+          duplicate: Este dispositivo ya tiene una llave de acceso para esta cuenta.
+          failed: No se ha podido crear la llave de acceso. Inténtalo de nuevo.
+          intro: Tu dispositivo te pedirá la huella dactilar, el reconocimiento facial o una llave de seguridad. Añade una llave de acceso en cada dispositivo desde el que inicies sesión.
+          name_label: Nombre de la llave de acceso
+          name_placeholder: Mi portátil
+          title: Añadir una llave de acceso
+          unsupported: Este navegador no es compatible con las llaves de acceso.
+      recovery_codes:
+        create:
+          success: Se han regenerado los códigos de recuperación.
+      setup:
+        added_on: 'Fecha de alta: %{date}'
+        email:
+          codes_sent_to: Los códigos se envían a %{email}
+          disable_confirm: ¿Quieres desactivar el código por correo electrónico?
+          title: Código por correo electrónico
+        last_used_on: 'Último uso: %{date}'
+        passkey:
+          empty_text: Inicia sesión con tu huella dactilar, el reconocimiento facial o el bloqueo de pantalla, sin escribir la contraseña. La llave de acceso se guarda en tu dispositivo y también sirve como segundo factor.
+          empty_title: Con las llaves de acceso no tienes que recordar contraseñas complejas.
+          remove_confirm: ¿Quieres eliminar esta llave de acceso?
+          title: Llave de acceso
+        remove: Eliminar
+        totp:
+          remove_confirm: ¿Quieres eliminar la aplicación de autenticación?
+          title: Aplicación de autenticación
+        turn_off: Desactivar
+      totp_authenticators:
+        create:
+          error: El código no es correcto. Comprueba el código en la aplicación e inténtalo de nuevo.
+          success: Se ha añadido la aplicación de autenticación a tu cuenta.
+        new:
+          cancel: Cancelar
+          code_step: Introduce el código de 6 dígitos que muestra la aplicación
+          confirm: Confirmar
+          error: La aplicación de autenticación ya está configurada.
+          manual_key: '¿No puedes escanear el código QR? Introduce la clave manualmente:'
+          qr_code_alt: Código QR para añadir esta cuenta a una aplicación de autenticación
+          scan_step: Escanea este código QR con la aplicación
+          title: Añadir una aplicación de autenticación
+          works_with: Compatible con Google Authenticator, Microsoft Authenticator, FreeOTP y aplicaciones similares.
+    two_factor_authentications:
+      setup_required:
+        alert: Debes configurar la autenticación de dos factores para continuar.
+      show:
+        add: Añadir un método
+        add_another: Añadir otro método
+        methods: Tus métodos de inicio de sesión
+        regenerate: Regenerar
+        regenerate_confirm: ¿Quieres continuar? Tus códigos actuales dejarán de funcionar.
+        required_by: Tu organización exige la autenticación de dos factores para tu cuenta. Puedes aplazar la configuración hasta el %{date}.
+        required_now: Tu organización exige la autenticación de dos factores para tu cuenta. Configúrala para continuar.
+        unused_codes:
+          one: "%{count} código sin usar"
+          other: "%{count} códigos sin usar"
+    two_factor_confirmations:
+      show:
+        actions:
+          authenticators:
+            destroy: Confirmar la eliminación de un método de segundo factor
+          email_authenticators:
+            create: Confirmar la activación del código por correo electrónico
+          passkey_authenticators:
+            create: Confirmar que quieres añadir una llave de acceso
+            new: Confirmar que quieres añadir una llave de acceso
+          recovery_codes:
+            create: Confirmar la regeneración de los códigos de recuperación
+          totp_authenticators:
+            create: Confirmar que quieres añadir una aplicación de autenticación
+            new: Confirmar que quieres añadir una aplicación de autenticación
+        back: Volver a la autenticación de dos factores
+        confirmed: Se ha confirmado el acceso. Ya puedes cambiar la configuración de la autenticación de dos factores.
+        exhausted: Has introducido demasiados códigos incorrectos. Inténtalo de nuevo.
+        expired: La solicitud del código ha caducado. Inténtalo de nuevo.
+        intro: Para cambiar la configuración de la autenticación de dos factores, primero confirma el acceso a tu cuenta.
+        or_use_code: O usa un código
+        password_button: Confirmar con la contraseña
+        title: Confirmar el acceso
+        wrong_password: La contraseña no es correcta. Inténtalo de nuevo.
+    two_factor_mailer:
+      attempts_exhausted:
+        action: Cambia tu contraseña
+        advice: Se ha introducido la contraseña correcta, así que es posible que alguien la conozca. Te recomendamos que la cambies.
+        instruction: Alguien ha introducido demasiados códigos de verificación incorrectos al intentar iniciar sesión en tu cuenta, así que hemos bloqueado el intento.
+        subject: Se ha bloqueado un intento de inicio de sesión en tu cuenta
+      challenge_code:
+        expiry:
+          one: El código caduca en %{count} minuto.
+          other: El código caduca en %{count} minutos.
+        ignore: Si no has solicitado este código, es posible que alguien conozca tu contraseña. Te recomendamos que la cambies.
+        instruction: 'Usa este código para confirmar tu identidad:'
+        subject: Tu código de verificación
+      factors_reset:
+        action: Configura un nuevo segundo factor
+        advice: Si no has solicitado este cambio, ponte en contacto de inmediato con el equipo de administración de la plataforma y cambia tu contraseña.
+        instruction: El equipo de administración ha eliminado todos los segundos factores y los códigos de recuperación de tu cuenta. Ahora puedes iniciar sesión solo con tu contraseña.
+        subject: Se ha restablecido la autenticación de dos factores de tu cuenta
+      greeting: ¡Hola, %{name}!
+    two_factor_setup_message:
+      cta_html: Tu organización exige la autenticación de dos factores. <a href="%{path}">Configúrala</a> antes del %{deadline}.
+      dismiss: Recordármelo más tarde
     user_activity:
       index:
         no_activities_warning: Esta participante no ha tenido ninguna actividad todavía.
@@ -1848,6 +2009,7 @@ es:
       locked: Tu cuenta está bloqueada.
       not_found_in_database: '%{authentication_keys} o contraseña no son válidos.'
       timeout: Tu sesión expiró. Por favor, vuelve a iniciarla para continuar.
+      two_factor_exhausted: Has introducido demasiados códigos incorrectos. Espera unos minutos y vuelve a iniciar sesión.
       unauthenticated: Debes iniciar sesión o crear una cuenta antes de continuar.
     invitations:
       edit:
@@ -2204,6 +2366,7 @@ es:
         profile: Mi cuenta
         public_profile: Mi perfil público
         title: Enlaces de perfil
+        two_factor_authentication: Inicio de sesión y seguridad
         unread_conversations: Tienes conversaciones sin leer
         unread_notifications: Tienes notificaciones sin leer
       user_profile:
@@ -2214,6 +2377,7 @@ es:
         notifications_settings: Configuración de las notificaciones
         profile: Perfil
         title: Configuración de la participante
+        two_factor_authentication: Inicio de sesión y seguridad
   locale:
     name: Castellano
     name_with_error: Castellano (¡error!)

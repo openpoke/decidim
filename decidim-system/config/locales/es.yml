@@ -13,10 +13,18 @@ es:
         scopes: Ámbitos disponibles
       organization:
         address: Nombre de host SMTP
+        available_two_factor_methods: Métodos de segundo factor disponibles
         from_email: Dirección de correo electrónico
         from_label: Etiqueta
         password: Contraseña
         port: Puerto
+        two_factor_authentication_enabled: Activar la autenticación de dos factores
+        two_factor_enforced_for: Quién debe usar la autenticación de dos factores
+        two_factor_enforced_for_admins: Personas administradoras
+        two_factor_enforced_for_all: Todas las personas participantes
+        two_factor_enforced_for_none: Nadie
+        two_factor_grace_period: Período de gracia
+        two_factor_grace_period_days: Días
         user_name: Nombre de usuario
       organization_file_uploads:
         allowed_content_types:
@@ -303,6 +311,7 @@ es:
           short_name_hint: Nombre corto utilizado para la Aplicación Web Progresiva (PWA). Debe tener un máximo de 12 caracteres.
           title: Nueva organización
         omniauth_settings:
+          bypass_two_factor: Confiar en este proveedor como segundo factor (omitir la verificación del segundo factor)
           decidim:
             client_id: ID del cliente
             client_secret: Secreto del cliente
@@ -331,6 +340,17 @@ es:
           placeholder:
             from_email: tu-organizacion@example.org
             from_label: el-nombre-de-tu-organizacion
+        two_factor_settings:
+          title: Autenticación de dos factores
+          two_factor_authentication_enabled_help: Si se desactiva, las personas participantes no podrán configurar un segundo factor ni se les podrá exigir que lo configuren.
+          two_factor_enforced_for:
+            options:
+              admins: Todas las personas con acceso al panel de administración (administradoras, administradoras de espacios, colaboradoras, moderadoras y evaluadoras) deben configurar un segundo factor para iniciar sesión.
+              all: Todas las personas participantes deben configurar un segundo factor para iniciar sesión.
+              none: El segundo factor es opcional para todo el mundo.
+          two_factor_grace_period_days_help:
+            one: Número de días que se puede aplazar la configuración desde que pasa a ser obligatoria (máximo %{max}). Introduce 0 para que no haya período de gracia o deja el campo vacío para usar el valor predeterminado (%{count} día).
+            other: Número de días que se puede aplazar la configuración desde que pasa a ser obligatoria (máximo %{max}). Introduce 0 para que no haya período de gracia o deja el campo vacío para usar el valor predeterminado (%{count} días).
         update:
           error: Se ha producido un error al actualizar esta organización.
           success: Organización actualizada correctamente.

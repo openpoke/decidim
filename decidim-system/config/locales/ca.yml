@@ -13,10 +13,18 @@ ca:
         scopes: Àmbits disponibles
       organization:
         address: Nom del servidor SMTP
+        available_two_factor_methods: Mètodes de segon factor disponibles
         from_email: Adreça de correu electrònic
         from_label: Etiqueta
         password: Contrasenya
         port: Port
+        two_factor_authentication_enabled: Activa l’autenticació de dos factors
+        two_factor_enforced_for: Qui ha de fer servir l’autenticació de dos factors
+        two_factor_enforced_for_admins: Persones administradores
+        two_factor_enforced_for_all: Totes les persones participants
+        two_factor_enforced_for_none: Ningú
+        two_factor_grace_period: Període de gràcia
+        two_factor_grace_period_days: Dies
         user_name: Nom d'usuari
       organization_file_uploads:
         allowed_content_types:
@@ -302,6 +310,7 @@ ca:
           short_name_hint: Nom curt que es farà servir per a l'Aplicació Web Progressiva (PWA). Ha de tenir un màxim de 12 caràcters.
           title: Nova organització
         omniauth_settings:
+          bypass_two_factor: Confia en aquest proveïdor com a segon factor (omet la verificació del segon factor)
           decidim:
             client_id: ID del client
             client_secret: Secret del client
@@ -330,6 +339,17 @@ ca:
           placeholder:
             from_email: la-teva-organitzacio@example.org
             from_label: el-nom-de-la-vostra-organitzacio
+        two_factor_settings:
+          title: Autenticació de dos factors
+          two_factor_authentication_enabled_help: Si es desactiva, les persones participants no podran configurar un segon factor ni se’ls podrà exigir que el configurin.
+          two_factor_enforced_for:
+            options:
+              admins: Totes les persones amb accés al tauler d’administració (administradores, administradores d’espais, col·laboradores, moderadores i avaluadores) han de configurar un segon factor per iniciar la sessió.
+              all: Totes les persones participants han de configurar un segon factor per iniciar la sessió.
+              none: El segon factor és opcional per a tothom.
+          two_factor_grace_period_days_help:
+            one: Nombre de dies que es pot ajornar la configuració des que esdevé obligatòria (màxim %{max}). Introdueix 0 per prescindir del període de gràcia o deixa el camp buit per fer servir el valor per defecte (%{count} dia).
+            other: Nombre de dies que es pot ajornar la configuració des que esdevé obligatòria (màxim %{max}). Introdueix 0 per prescindir del període de gràcia o deixa el camp buit per fer servir el valor per defecte (%{count} dies).
         update:
           error: S'ha produït un error en actualitzar aquesta organització.
           success: L'organització s'ha actualitzat correctament.
